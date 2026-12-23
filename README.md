@@ -3,10 +3,10 @@
 ## Ficha de estado
 
 - **Objetivo:** Plantilla PWA zero-backend para que amigos y familiares gestionen su presupuesto mensual por sobres y huchas de ahorro desde el móvil usando su propio Google Sheets en Google Drive como base de datos única.
-- **Estado actual:** MVP inicial implementado (2026-12-23) a partir de `SPEC-00_sobres-personal-template`: auth GIS (`drive.file`), auto-aprovisionamiento con 3 plantillas de onboarding, cliente Sheets v4 (`batchGet` / `append` / `update` / `deleteDimension`), dominio TS con tests Vitest, feature flags en `Configuracion` y Modo Demo en memoria. Pendiente de pruebas con `VITE_GOOGLE_CLIENT_ID` real y despliegue estático.
-- **Despliegue y puerto:** Estático (GitHub Pages / Cloudflare Pages / Vercel). Desarrollo local con Vite (`npm run dev`). Sin backend ni puerto de API.
+- **Estado actual:** `SPEC-01` implementada, aprobada y pulida (`unslop-anything treat`) el 2026-12-23: auth GIS (`drive.file`), auto-aprovisionamiento con 3 plantillas de onboarding, cliente Sheets v4 (`batchGet` / `append` / `update` / `deleteDimension`), dominio TS con tests Vitest (7/7), feature flags en `Configuracion`, Modo Demo en memoria y login real con Google verificado en local. Pendiente de subir a GitHub y desplegar en hosting estático (Cloudflare Pages / Vercel / GitHub Pages).
+- **Despliegue y puerto:** Estático (Cloudflare Pages / Vercel / GitHub Pages). Desarrollo local con Vite (`npm run dev`, puerto `5173`/`5174`). Sin backend ni puerto de API.
 - **Stack y datos:** React 18, TypeScript, Vite, `vite-plugin-pwa`, Vitest. Datos en el Google Sheets del usuario (`Movimientos A:O`, `Categorias A:F`, `Configuracion A:C`, `Notas A:H`).
-- **Pendiente / Próximos pasos:** Configurar `VITE_GOOGLE_CLIENT_ID` para probar OAuth real en navegador e iOS Safari, validar auto-aprovisionamiento en una cuenta real y publicar en GitHub Pages / Cloudflare Pages.
+- **Pendiente / Próximos pasos:** Subir repo a GitHub, conectar Cloudflare Pages / Vercel / GitHub Pages con `VITE_GOOGLE_CLIENT_ID`, añadir el dominio final y los Gmail de amigos/familiares en Google Cloud Console y (opcional) personalizar iconos PNG propios.
 
 ## Cómo funciona
 

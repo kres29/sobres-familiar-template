@@ -1,0 +1,1076 @@
+{
+  "version": 1,
+  "targets": [
+    "src"
+  ],
+  "items": [
+    {
+      "kind": "file",
+      "value": "src/App.tsx",
+      "file": "src/App.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onSelectPreset handleSelectPreset",
+      "line": 555,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onCancel setShowDemoPicker",
+      "line": 556,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick handleGoogleLogin",
+      "line": 581,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setAuthError",
+      "line": 614,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setShowDemoPicker",
+      "line": 660,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick refreshWorkspace",
+      "line": 668,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick handleLogout",
+      "line": 677,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick handleReconnectGoogle",
+      "line": 706,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onDismiss setLastCreated",
+      "line": 724,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onSubmit handleCreateMovement",
+      "line": 738,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onSelectMovement setEditingMovement",
+      "line": 747,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onOpenHistory setHistoryFilters",
+      "line": 748,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onFiltersChange setHistoryFilters",
+      "line": 766,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onSelectMovement setEditingMovement",
+      "line": 767,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onCycleChange setSelectedCycle",
+      "line": 782,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onEditCategories setActiveTab",
+      "line": 783,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onMarkAdjusted handleMarkAdjusted",
+      "line": 784,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onSelectEnvelope openCategoryHistory",
+      "line": 785,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onSelectSavingsJar openCategoryHistory",
+      "line": 788,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onCreateNote handleCreateNote",
+      "line": 799,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onUpdateNote handleUpdateNote",
+      "line": 800,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onDeleteNote handleDeleteNote",
+      "line": 801,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onCreateCategory handleCreateCategory",
+      "line": 812,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onUpdateCategory handleUpdateCategory",
+      "line": 813,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick handleSwitchSheet",
+      "line": 831,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onSave handleUpdateMovement",
+      "line": 868,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onDelete handleDeleteMovement",
+      "line": 869,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClose setEditingMovement",
+      "line": 870,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setActiveTab",
+      "line": 883,
+      "file": "src/App.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/api/googleAuth.ts",
+      "file": "src/api/googleAuth.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/api/sheetProvisioner.ts",
+      "file": "src/api/sheetProvisioner.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/api/sheetsClient.ts",
+      "file": "src/api/sheetsClient.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/components/CategoriesManager.tsx",
+      "file": "src/components/CategoriesManager.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onClick openCreate",
+      "line": 178,
+      "file": "src/components/CategoriesManager.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onCancel e.preventDefault",
+      "line": 190,
+      "file": "src/components/CategoriesManager.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick if",
+      "line": 194,
+      "file": "src/components/CategoriesManager.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick closeForm",
+      "line": 209,
+      "file": "src/components/CategoriesManager.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onSubmit handleSubmit",
+      "line": 217,
+      "file": "src/components/CategoriesManager.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setForm",
+      "line": 224,
+      "file": "src/components/CategoriesManager.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange const",
+      "line": 243,
+      "file": "src/components/CategoriesManager.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setForm",
+      "line": 266,
+      "file": "src/components/CategoriesManager.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setForm",
+      "line": 284,
+      "file": "src/components/CategoriesManager.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setForm",
+      "line": 294,
+      "file": "src/components/CategoriesManager.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setForm",
+      "line": 306,
+      "file": "src/components/CategoriesManager.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick openEdit",
+      "line": 358,
+      "file": "src/components/CategoriesManager.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "category-modal-title",
+      "line": 201,
+      "file": "src/components/CategoriesManager.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "cat-name",
+      "line": 221,
+      "file": "src/components/CategoriesManager.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "cat-type",
+      "line": 241,
+      "file": "src/components/CategoriesManager.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "cat-budget",
+      "line": 262,
+      "file": "src/components/CategoriesManager.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "cat-order",
+      "line": 279,
+      "file": "src/components/CategoriesManager.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/EnvelopeFeedbackCard.tsx",
+      "file": "src/components/EnvelopeFeedbackCard.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onDismiss",
+      "line": 32,
+      "file": "src/components/EnvelopeFeedbackCard.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/EnvelopesPanel.tsx",
+      "file": "src/components/EnvelopesPanel.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onCycleChange",
+      "line": 110,
+      "file": "src/components/EnvelopesPanel.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange if",
+      "line": 120,
+      "file": "src/components/EnvelopesPanel.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onCycleChange",
+      "line": 130,
+      "file": "src/components/EnvelopesPanel.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onEditCategories",
+      "line": 139,
+      "file": "src/components/EnvelopesPanel.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setOnlySelectedCycle",
+      "line": 208,
+      "file": "src/components/EnvelopesPanel.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick handleMark",
+      "line": 258,
+      "file": "src/components/EnvelopesPanel.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onEditCategories",
+      "line": 277,
+      "file": "src/components/EnvelopesPanel.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onSelectEnvelope",
+      "line": 347,
+      "file": "src/components/EnvelopesPanel.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onEditCategories",
+      "line": 375,
+      "file": "src/components/EnvelopesPanel.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onSelectSavingsJar",
+      "line": 457,
+      "file": "src/components/EnvelopesPanel.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/MovementEditModal.tsx",
+      "file": "src/components/MovementEditModal.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onCancel e.preventDefault",
+      "line": 200,
+      "file": "src/components/MovementEditModal.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick if",
+      "line": 204,
+      "file": "src/components/MovementEditModal.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onClose",
+      "line": 217,
+      "file": "src/components/MovementEditModal.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onSubmit handleSubmit",
+      "line": 225,
+      "file": "src/components/MovementEditModal.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick handleTipoChange",
+      "line": 232,
+      "file": "src/components/MovementEditModal.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setImporteStr",
+      "line": 246,
+      "file": "src/components/MovementEditModal.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setConcepto",
+      "line": 257,
+      "file": "src/components/MovementEditModal.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setCategoria",
+      "line": 266,
+      "file": "src/components/MovementEditModal.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setMedioPago",
+      "line": 287,
+      "file": "src/components/MovementEditModal.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setPagadoPor",
+      "line": 302,
+      "file": "src/components/MovementEditModal.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setMedioPago",
+      "line": 318,
+      "file": "src/components/MovementEditModal.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setAdelantadoBolsillo",
+      "line": 338,
+      "file": "src/components/MovementEditModal.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setFecha",
+      "line": 351,
+      "file": "src/components/MovementEditModal.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setNotas",
+      "line": 361,
+      "file": "src/components/MovementEditModal.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setConfirmDelete",
+      "line": 378,
+      "file": "src/components/MovementEditModal.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick handleDelete",
+      "line": 392,
+      "file": "src/components/MovementEditModal.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setConfirmDelete",
+      "line": 400,
+      "file": "src/components/MovementEditModal.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "edit-movement-title",
+      "line": 211,
+      "file": "src/components/MovementEditModal.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "edit-importe",
+      "line": 242,
+      "file": "src/components/MovementEditModal.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "edit-concepto",
+      "line": 254,
+      "file": "src/components/MovementEditModal.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "edit-categoria",
+      "line": 264,
+      "file": "src/components/MovementEditModal.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "edit-medio-pago",
+      "line": 285,
+      "file": "src/components/MovementEditModal.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "edit-pagado-por",
+      "line": 300,
+      "file": "src/components/MovementEditModal.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "edit-medio-pago",
+      "line": 316,
+      "file": "src/components/MovementEditModal.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "edit-fecha",
+      "line": 348,
+      "file": "src/components/MovementEditModal.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "edit-notas",
+      "line": 358,
+      "file": "src/components/MovementEditModal.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/MovementForm.tsx",
+      "file": "src/components/MovementForm.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onSubmit handleSubmit",
+      "line": 296,
+      "file": "src/components/MovementForm.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setTipo",
+      "line": 307,
+      "file": "src/components/MovementForm.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setImporteStr",
+      "line": 323,
+      "file": "src/components/MovementForm.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick applyShortcut",
+      "line": 341,
+      "file": "src/components/MovementForm.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onFocus setConceptFocused",
+      "line": 369,
+      "file": "src/components/MovementForm.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onBlur window.setTimeout",
+      "line": 370,
+      "file": "src/components/MovementForm.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onKeyDown if",
+      "line": 376,
+      "file": "src/components/MovementForm.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setConcepto",
+      "line": 398,
+      "file": "src/components/MovementForm.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onMouseDown e.preventDefault",
+      "line": 424,
+      "file": "src/components/MovementForm.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick applyShortcut",
+      "line": 425,
+      "file": "src/components/MovementForm.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setCategoria",
+      "line": 445,
+      "file": "src/components/MovementForm.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setMedioPago",
+      "line": 470,
+      "file": "src/components/MovementForm.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setPagadoPor",
+      "line": 485,
+      "file": "src/components/MovementForm.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setMedioPago",
+      "line": 501,
+      "file": "src/components/MovementForm.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setAdelantadoBolsillo",
+      "line": 521,
+      "file": "src/components/MovementForm.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setFecha",
+      "line": 534,
+      "file": "src/components/MovementForm.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setShowNotes",
+      "line": 542,
+      "file": "src/components/MovementForm.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setNotas",
+      "line": 557,
+      "file": "src/components/MovementForm.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "importe",
+      "line": 318,
+      "file": "src/components/MovementForm.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "concepto",
+      "line": 355,
+      "file": "src/components/MovementForm.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "concepto-listbox",
+      "line": 406,
+      "file": "src/components/MovementForm.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "categoria",
+      "line": 443,
+      "file": "src/components/MovementForm.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "medio-pago",
+      "line": 468,
+      "file": "src/components/MovementForm.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "pagado-por",
+      "line": 483,
+      "file": "src/components/MovementForm.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "medio-pago",
+      "line": 499,
+      "file": "src/components/MovementForm.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "fecha",
+      "line": 531,
+      "file": "src/components/MovementForm.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "notas",
+      "line": 553,
+      "file": "src/components/MovementForm.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/MovementRow.tsx",
+      "file": "src/components/MovementRow.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onSelect",
+      "line": 26,
+      "file": "src/components/MovementRow.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/MovementsHistory.tsx",
+      "file": "src/components/MovementsHistory.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onClick resetFilters",
+      "line": 120,
+      "file": "src/components/MovementsHistory.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange onFiltersChange",
+      "line": 131,
+      "file": "src/components/MovementsHistory.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange onFiltersChange",
+      "line": 145,
+      "file": "src/components/MovementsHistory.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange onFiltersChange",
+      "line": 163,
+      "file": "src/components/MovementsHistory.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange onFiltersChange",
+      "line": 184,
+      "file": "src/components/MovementsHistory.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange onFiltersChange",
+      "line": 205,
+      "file": "src/components/MovementsHistory.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange onFiltersChange",
+      "line": 224,
+      "file": "src/components/MovementsHistory.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onSelect onSelectMovement",
+      "line": 275,
+      "file": "src/components/MovementsHistory.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "hist-cycle",
+      "line": 143,
+      "file": "src/components/MovementsHistory.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "hist-type",
+      "line": 161,
+      "file": "src/components/MovementsHistory.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "hist-person",
+      "line": 182,
+      "file": "src/components/MovementsHistory.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "hist-cat",
+      "line": 203,
+      "file": "src/components/MovementsHistory.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "hist-cat",
+      "line": 222,
+      "file": "src/components/MovementsHistory.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/NotesPanel.tsx",
+      "file": "src/components/NotesPanel.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onClick openCreate",
+      "line": 237,
+      "file": "src/components/NotesPanel.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setFilterType",
+      "line": 257,
+      "file": "src/components/NotesPanel.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onSubmit handleSubmit",
+      "line": 265,
+      "file": "src/components/NotesPanel.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick closeForm",
+      "line": 273,
+      "file": "src/components/NotesPanel.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setTipo",
+      "line": 286,
+      "file": "src/components/NotesPanel.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setTitulo",
+      "line": 299,
+      "file": "src/components/NotesPanel.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setContenido",
+      "line": 317,
+      "file": "src/components/NotesPanel.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setItems",
+      "line": 332,
+      "file": "src/components/NotesPanel.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setItems",
+      "line": 346,
+      "file": "src/components/NotesPanel.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setItems",
+      "line": 359,
+      "file": "src/components/NotesPanel.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setNewItemText",
+      "line": 377,
+      "file": "src/components/NotesPanel.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onKeyDown handleDraftKeyDown",
+      "line": 378,
+      "file": "src/components/NotesPanel.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick appendDraftItem",
+      "line": 384,
+      "file": "src/components/NotesPanel.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setFijada",
+      "line": 396,
+      "file": "src/components/NotesPanel.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick handleTogglePin",
+      "line": 454,
+      "file": "src/components/NotesPanel.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick openEdit",
+      "line": 462,
+      "file": "src/components/NotesPanel.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setConfirmDeleteId",
+      "line": 470,
+      "file": "src/components/NotesPanel.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick handleClearChecked",
+      "line": 502,
+      "file": "src/components/NotesPanel.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange handleToggleChecklistItem",
+      "line": 521,
+      "file": "src/components/NotesPanel.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onSubmit e.preventDefault",
+      "line": 534,
+      "file": "src/components/NotesPanel.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setQuickAddByNote",
+      "line": 543,
+      "file": "src/components/NotesPanel.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick handleConfirmDelete",
+      "line": 572,
+      "file": "src/components/NotesPanel.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setConfirmDeleteId",
+      "line": 580,
+      "file": "src/components/NotesPanel.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "note-title",
+      "line": 296,
+      "file": "src/components/NotesPanel.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "note-content",
+      "line": 314,
+      "file": "src/components/NotesPanel.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "note-new-item",
+      "line": 374,
+      "file": "src/components/NotesPanel.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/OnboardingView.tsx",
+      "file": "src/components/OnboardingView.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setSelected",
+      "line": 45,
+      "file": "src/components/OnboardingView.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onSelectPreset",
+      "line": 70,
+      "file": "src/components/OnboardingView.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onCancel",
+      "line": 85,
+      "file": "src/components/OnboardingView.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/RecentMovementsList.tsx",
+      "file": "src/components/RecentMovementsList.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onOpenHistory",
+      "line": 40,
+      "file": "src/components/RecentMovementsList.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onSelect onSelectMovement",
+      "line": 52,
+      "file": "src/components/RecentMovementsList.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/domain/envelopes.ts",
+      "file": "src/domain/envelopes.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/domain/normalize.ts",
+      "file": "src/domain/normalize.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/domain/presets.ts",
+      "file": "src/domain/presets.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/main.tsx",
+      "file": "src/main.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/store/appStore.ts",
+      "file": "src/store/appStore.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/styles.css",
+      "file": "src/styles.css",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/types/finance.ts",
+      "file": "src/types/finance.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/utils/format.ts",
+      "file": "src/utils/format.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/utils/shortcuts.ts",
+      "file": "src/utils/shortcuts.ts",
+      "line": 1
+    }
+  ]
+}

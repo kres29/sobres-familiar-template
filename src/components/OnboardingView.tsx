@@ -28,8 +28,8 @@ export function OnboardingView({
         <h1>Elige cómo empezar</h1>
         <p className="muted">
           {isDemo
-            ? "Prueba cualquiera de las 3 plantillas con datos de ejemplo en memoria."
-            : "Crearemos la hoja «Gestor Sobres Personal» en tu Google Drive con estas categorías. Luego podrás cambiarlo cuando quieras."}
+            ? "Prueba una plantilla con datos de ejemplo en memoria."
+            : "Crearemos la hoja «Gestor Sobres Personal» en tu Drive con estas categorías."}
         </p>
 
         <div className="preset-list" role="radiogroup" aria-label="Plantilla inicial">

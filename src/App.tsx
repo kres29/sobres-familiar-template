@@ -178,6 +178,7 @@ export function App() {
   const [historyFilters, setHistoryFilters] = useState<HistoryFilters>(
     DEFAULT_HISTORY_FILTERS
   );
+  const [confirmSwitchSheet, setConfirmSwitchSheet] = useState<boolean>(false);
 
   const googleConfigured = isGoogleAuthConfigured();
 
@@ -341,6 +342,7 @@ export function App() {
 
   function handleSwitchSheet() {
     clearStoredSpreadsheetId();
+    setConfirmSwitchSheet(false);
     setWorkspace(null);
     setNeedsOnboarding(true);
   }
@@ -569,9 +571,8 @@ export function App() {
           <div className="brand-pill">Sobres Personal</div>
           <h1>Tus sobres en tu propio Drive</h1>
           <p className="muted">
-            Sin servidores ni intermediarios. La app crea un Google Sheet en tu
-            cuenta con permiso mínimo (<code>drive.file</code>) para que solo tú
-            tengas tus datos.
+            Sin servidores ni suscripciones. La app crea un Google Sheet en tu
+            cuenta y solo accede a esa hoja para que únicamente tú veas tus datos.
           </p>
 
           <div className="login-btn-wrap">
@@ -824,13 +825,13 @@ export function App() {
                     <code>Configuracion</code> para activar o desactivar opciones.
                   </p>
                 </div>
-                {workspace.mode === "sheets" && (
+                {workspace.mode === "sheets" && !confirmSwitchSheet && (
                   <button
                     type="button"
                     className="btn-link"
-                    onClick={handleSwitchSheet}
+                    onClick={() => setConfirmSwitchSheet(true)}
                   >
-                    Re-crear hoja
+                    Cambiar de hoja
                   </button>
                 )}
               </div>
@@ -845,6 +846,29 @@ export function App() {
                   Notas: {showNotes ? "Sí" : "No"}
                 </span>
               </div>
+              {workspace.mode === "sheets" && confirmSwitchSheet && (
+                <div className="confirm-delete-box switch-sheet-confirm">
+                  <span className="small">
+                    Esto desvinculará la hoja actual en este navegador (no la borra de Drive) y abrirá el selector de plantilla.
+                  </span>
+                  <div className="grid-2">
+                    <button
+                      type="button"
+                      className="btn-danger"
+                      onClick={handleSwitchSheet}
+                    >
+                      Sí, cambiar
+                    </button>
+                    <button
+                      type="button"
+                      className="btn-secondary"
+                      onClick={() => setConfirmSwitchSheet(false)}
+                    >
+                      Cancelar
+                    </button>
+                  </div>
+                </div>
+              )}
             </section>
           </>
         )}

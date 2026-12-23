@@ -1516,26 +1516,38 @@ summary:focus-visible {
 
 .preset-list {
   display: grid;
-  gap: 10px;
-  margin: 16px 0;
+  gap: 8px;
+  margin: 14px 0;
 }
 
 .preset-card {
   text-align: left;
   width: 100%;
   min-height: 44px;
-  padding: 14px 16px;
-  border-radius: 16px;
-  border: 1.5px solid var(--border, #d6e3df);
-  background: #ffffff;
-  color: inherit;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
   cursor: pointer;
-  transition: border-color 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+  transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+@media (hover: hover) {
+  .preset-card:hover:not(:disabled):not(.active) {
+    border-color: var(--input-border);
+    background: var(--surface-subtle);
+  }
+}
+
+.preset-card:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
 }
 
 .preset-card.active {
-  border-color: var(--primary, #0b6e5c);
-  background: #eef8f5;
+  border-color: var(--primary);
+  background: var(--primary-tint);
   box-shadow: 0 0 0 3px rgba(11, 110, 92, 0.12);
 }
 
@@ -1544,30 +1556,30 @@ summary:focus-visible {
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  margin-bottom: 4px;
+  margin-bottom: 3px;
 }
 
 .preset-badge {
   font-size: 0.72rem;
   font-weight: 600;
-  padding: 3px 8px;
+  padding: 2px 8px;
   border-radius: 999px;
-  background: #e1f1ec;
-  color: #0b6e5c;
+  background: var(--primary-soft);
+  color: var(--primary);
   white-space: nowrap;
 }
 
 .preset-desc {
-  margin: 0 0 8px;
-  font-size: 0.88rem;
-  color: var(--muted, #556b65);
+  margin: 0 0 6px;
+  font-size: 0.86rem;
+  color: var(--text-secondary);
 }
 
 .preset-highlights {
   margin: 0;
-  padding-left: 18px;
-  font-size: 0.82rem;
-  color: var(--text, #16302a);
+  padding-left: 16px;
+  font-size: 0.8rem;
+  color: var(--muted);
   display: grid;
   gap: 2px;
 }
@@ -1580,20 +1592,21 @@ summary:focus-visible {
 .demo-entry-btn {
   width: 100%;
   min-height: 44px;
-  margin-top: 10px;
+  margin-top: 8px;
 }
 
 .reconnect-banner {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 10px;
   padding: 12px 14px;
   margin-bottom: 12px;
   border-radius: 14px;
-  background: #fff6e5;
-  border: 1px solid #f0cf8e;
-  color: #6b4700;
+  background: var(--warn-bg);
+  border: 1px solid var(--warn-border);
+  color: var(--warn-text);
   font-size: 0.9rem;
 }
 
@@ -1606,16 +1619,22 @@ summary:focus-visible {
 
 .flag-pill {
   font-size: 0.8rem;
-  padding: 5px 10px;
+  padding: 4px 10px;
   border-radius: 999px;
-  background: #edf1f0;
-  color: #556b65;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  color: var(--muted);
 }
 
 .flag-pill.on {
-  background: #e1f1ec;
-  color: #0b6e5c;
+  background: var(--primary-tint);
+  border-color: var(--primary-soft);
+  color: var(--primary);
   font-weight: 600;
+}
+
+.switch-sheet-confirm {
+  margin-top: 12px;
 }
 
 .bottom-nav {
