@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b6e5c" />
+    <title>Política de Privacidad — Gestor Sobres Personal</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 32px 20px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, system-ui, sans-serif;
+        background: #f3f7f6;
+        color: #111827;
+        line-height: 1.6;
+      }
+      main {
+        max-width: 680px;
+        margin: 0 auto;
+        background: #ffffff;
+        border: 1px solid #e5ecea;
+        border-radius: 16px;
+        padding: 28px 24px;
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 1.5rem;
+        color: #0b6e5c;
+      }
+      h2 {
+        margin: 22px 0 8px;
+        font-size: 1.05rem;
+      }
+      p, li {
+        color: #334155;
+        font-size: 0.95rem;
+      }
+      .meta {
+        font-size: 0.85rem;
+        color: #64748b;
+        margin-bottom: 18px;
+      }
+      a {
+        color: #0b6e5c;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Política de Privacidad</h1>
+      <p class="meta">Gestor Sobres Personal · Última actualización: 23 de diciembre de 2026</p>
+
+      <h2>1. Arquitectura sin servidor</h2>
+      <p>
+        <strong>Gestor Sobres Personal</strong> es una aplicación web estática (PWA) que
+        funciona íntegramente en tu navegador. No dispone de servidor propio, base de datos
+        externa ni sistemas de analítica o publicidad.
+      </p>
+
+      <h2>2. Qué datos se usan y dónde se guardan</h2>
+      <ul>
+        <li>
+          <strong>Tu propio Google Drive:</strong> la aplicación solicita únicamente el permiso
+          mínimo <code>drive.file</code> para crear y gestionar la hoja de cálculo
+          <em>«Gestor Sobres Personal»</em> en tu propia cuenta de Google. No puede leer ni
+          modificar otros archivos de tu Drive.
+        </li>
+        <li>
+          <strong>Sin almacenamiento en servidores de terceros:</strong> todos tus movimientos,
+          categorías, configuración y notas viven exclusivamente en tu hoja de Google Sheets.
+        </li>
+        <li>
+          <strong>Sesión en tu dispositivo:</strong> el token de acceso de Google se mantiene
+          únicamente en memoria mientras la pestaña está abierta. En <code>localStorage</code>
+          solo se guarda el identificador de tu hoja (<code>spreadsheetId</code>) para
+          encontrarla rápidamente al volver a entrar.
+        </li>
+      </ul>
+
+      <h2>3. Compartición de datos</h2>
+      <p>
+        El desarrollador no recibe, almacena, vende ni comparte ninguno de tus datos financieros
+        ni personales con terceros. La comunicación ocurre directamente entre tu navegador y
+        las APIs oficiales de Google.
+      </p>
+
+      <h2>4. Revocación y borrado</h2>
+      <p>
+        Puedes revocar el acceso en cualquier momento desde la configuración de seguridad de tu
+        cuenta de Google y eliminar tu hoja de cálculo directamente en Google Drive.
+      </p>
+
+      <h2>5. Contacto</h2>
+      <p>
+        Para cualquier consulta sobre esta aplicación, puedes escribir a
+        <a href="mailto:krespo29@gmail.com">krespo29@gmail.com</a>.
+      </p>
+
+      <p><a href="/">← Volver a la aplicación</a></p>
+    </main>
+  </body>
+</html>

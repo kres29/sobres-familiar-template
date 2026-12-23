@@ -14,6 +14,7 @@ export default defineConfig({
         clientsClaim: true,
         skipWaiting: true,
         cleanupOutdatedCaches: true,
+        navigateFallbackDenylist: [/^\/privacy\.html$/],
       },
       includeAssets: [
         "favicon.svg",
