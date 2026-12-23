@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#0f766e"/>
+  <!-- Safe zone ~62%: envelope & bills within x:106..406, y:108..400 -->
+  <!-- Open back flap -->
+  <path d="M116 226 L256 122 L396 226 Z" fill="#0b4f4a"/>
+  <!-- Left banknote -->
+  <g transform="rotate(-8 256 220)">
+    <rect x="148" y="132" width="196" height="118" rx="14" fill="#16a34a" stroke="#bbf7d0" stroke-width="7"/>
+    <rect x="164" y="148" width="164" height="86" rx="8" fill="none" stroke="#86efac" stroke-width="3" opacity="0.8"/>
+    <circle cx="246" cy="191" r="26" fill="#dcfce7" opacity="0.92"/>
+  </g>
+  <!-- Right banknote -->
+  <g transform="rotate(7 256 220)">
+    <rect x="168" y="124" width="198" height="120" rx="14" fill="#22c55e" stroke="#f0fdf4" stroke-width="7"/>
+    <rect x="184" y="140" width="166" height="88" rx="8" fill="none" stroke="#dcfce7" stroke-width="3" opacity="0.85"/>
+    <circle cx="267" cy="184" r="28" fill="#f0fdf4"/>
+    <text x="267" y="196" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="38" font-weight="800" fill="#15803d">€</text>
+  </g>
+  <!-- Envelope front pocket -->
+  <rect x="116" y="216" width="280" height="176" rx="22" fill="#ffffff"/>
+  <!-- Inner fold lines -->
+  <path d="M122 384 L208 308 M390 384 L304 308" fill="none" stroke="#e2e8f0" stroke-width="10" stroke-linecap="round"/>
+  <!-- V crease -->
+  <path d="M120 222 L256 322 L392 222" fill="none" stroke="#0f766e" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

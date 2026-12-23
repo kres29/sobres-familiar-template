@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <rect width="192" height="192" fill="#0f766e"/>
+  <path d="M43.5 84.75 L96 45.75 L148.5 84.75 Z" fill="#0b4f4a"/>
+  <g transform="rotate(-8 96 82.5)">
+    <rect x="55.5" y="49.5" width="73.5" height="44.25" rx="5.25" fill="#16a34a" stroke="#bbf7d0" stroke-width="2.6"/>
+    <circle cx="92.25" cy="71.6" r="9.75" fill="#dcfce7" opacity="0.92"/>
+  </g>
+  <g transform="rotate(7 96 82.5)">
+    <rect x="63" y="46.5" width="74.25" height="45" rx="5.25" fill="#22c55e" stroke="#f0fdf4" stroke-width="2.6"/>
+    <circle cx="100.1" cy="69" r="10.5" fill="#f0fdf4"/>
+    <text x="100.1" y="73.5" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14.25" font-weight="800" fill="#15803d">€</text>
+  </g>
+  <rect x="43.5" y="81" width="105" height="66" rx="8.25" fill="#ffffff"/>
+  <path d="M45.75 144 L78 115.5 M146.25 144 L114 115.5" fill="none" stroke="#e2e8f0" stroke-width="3.75" stroke-linecap="round"/>
+  <path d="M45 83.25 L96 120.75 L147 83.25" fill="none" stroke="#0f766e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
