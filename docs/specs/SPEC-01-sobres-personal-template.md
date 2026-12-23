@@ -4,10 +4,11 @@
 | --- | --- |
 | Proyecto | `sobres-personal-template` |
 | Tipo de cambio | Nuevo proyecto (MVP PWA zero-backend) + pulido `unslop-anything treat` |
-| Estado | Implementado y verificado |
+| Estado | Implementado, verificado y desplegado en producción |
 | Fecha | 2026-12-23 |
-| Rama | `main` (repo local, pendiente de push al crear remoto en GitHub) |
-| SPEC origen | `SPEC-00_sobres-personal-template` (Google Drive) |
+| Rama | `main` (`https://github.com/kres29/sobres-familiar-template`) |
+| Producción | `https://sobres-familiar-template.krespo29.workers.dev` (Cloudflare Workers Static Assets) |
+| SPEC origen | `SPEC-00_sobres-personal-template` (archivada en `Implementadas`) |
 
 ## 1. Objetivo
 
@@ -31,11 +32,12 @@ Crear una plantilla PWA **zero-backend** reutilizable para que amigos y familiar
   - Tokens CSS unificados en `.onboarding-card`, `.preset-card`, `.reconnect-banner`, `.flags-strip`.
   - Copy sin jerga técnica (`drive.file`) en login y confirmación inline en `Cambiar de hoja`.
   - `.unslop-anything/chart.md` y `.unslop-anything/visits/2026-12-23-2029-onboarding-login.md`.
-- **Documentación:** `README.md` (con `## Ficha de estado` y guía Google Cloud) y `docs/specs/SPEC-01-sobres-personal-template.md`.
+- **Despliegue y privacidad pública:** `wrangler.jsonc` (Cloudflare Workers Static Assets con fallback SPA), `public/privacy.html` (`/privacy.html`), `navigateFallbackDenylist` en `vite.config.ts` y `.github/workflows/sync-readme.yml`.
+- **Documentación:** `README.md` (con `## Ficha de estado` en tabla estándar, arquitectura y guía de Google Cloud/Cloudflare) y `docs/specs/SPEC-01-sobres-personal-template.md`.
 
 ## 3. Plan de pruebas y verificación
 
-- **Login Google real en `http://localhost:5174`:** probado y aprobado por Pablo.
+- **Login Google real en local y producción:** probado y aprobado por Pablo en `http://localhost:5174` y `https://sobres-familiar-template.krespo29.workers.dev` (sin Cloudflare Access).
 - **Modo Demo (`/?demo=1`):** 3 plantillas operativas en memoria.
 - **Vitest (`npm test`):** `1 passed, 7 passed (7)` en `204ms`.
 - **Build estático (`npm run build`):** `tsc && vite build` OK en `293ms` (`dist/` PWA con 10 entradas precacheadas).
